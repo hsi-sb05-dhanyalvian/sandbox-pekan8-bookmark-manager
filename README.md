@@ -1,4 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<center>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيْمِ</center>
+<br />
+
+# B2/P8: Bookmark Manager
+Materi pekan kedelapan. Pelajari cara menyiapkan fondasi backend untuk aplikasi full-stack Anda, termasuk setup database di Supabase, mendefinisikan skema dengan Prisma.
+
+## Features
+- Proyek baru di `Supabase`.
+- Proyek `Next.js` baru dengan nama `bookmark-app`.
+- Inisialisasi `Prisma` dan isi `schema.prisma`.
+- Setup `.env` for connection to `Superbase`.
+- Run `npx prisma db push`.
+- Enabled provider Email di `Supabase Auth`.
+
+
+## Screenshot
+![Alt text](/public/images/supabase.png?raw=true "Screenshot")
 
 ## Getting Started
 
